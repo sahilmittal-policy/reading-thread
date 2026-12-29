@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>The reading thread</title>
+<meta name="description" content="160 books in 14 threads, in a 3D library at night, joined by one red line.">
+<meta name="repo" content="sahilmittal-policy/reading-thread">
+<meta property="og:title" content="The reading thread"><meta property="og:image" content="docs/room.jpg">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<canvas id="room" role="img" aria-label="A round library at night. Use the Catalogue button for a full list of the books."></canvas>
+<canvas id="sky" role="img" aria-label="A star chart of the reading list. Use the Catalogue button for a full list."></canvas>
+<div id="vig"></div>
+<header id="hero"><h1>The reading thread</h1><p>A round reading room, after hours. Drag to look around, step up to a shelf, and take down a book. Every one you finish keeps a candle lit.</p></header>
+<button id="prog" aria-label="Reading progress, open the catalogue">Lighting the lamps</button>
+<section id="cap" aria-live="polite"><button class="arr" id="pv" aria-label="Previous bookcase">‹</button><div><button id="capb"><h2 id="cn"></h2><p id="cq"></p></button></div><button class="arr" id="nx" aria-label="Next bookcase">›</button></section>
+<nav id="bar" aria-label="Room tools"><div><button id="bRoom">Whole room</button><button id="bSky" aria-pressed="false">Star chart</button><button id="bCat">Catalogue</button><button id="bNext">Read next</button><button id="bSt">Staircases</button><button id="bMoth">Follow the moth</button><button id="bSv">Saving</button></div></nav>
+<div id="tip"></div>
+<aside id="side" aria-label="Card catalogue"><div id="sh"></div><button class="x" id="sx" aria-label="Close the catalogue">×</button><div id="sb"></div></aside>
+<div id="veil"></div>
+<article id="tome" role="dialog" aria-label="Open book"><div id="cover"></div><div id="bk"><div class="pg" id="pl"></div><div class="pg" id="pr"></div></div><div id="turn"><button id="tb"></button><button id="tf"></button></div><button class="x" id="bx" aria-label="Put the book back">×</button></article>
+<script src="js/three.min.js"></script>
+<script src="js/sync.js"></script>
+<script src="js/library.js"></script></body></html>

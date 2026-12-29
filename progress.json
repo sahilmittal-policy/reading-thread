@@ -1,0 +1,44 @@
+{
+ "books": {
+  "the-dispossessed": {
+   "status": "Read",
+   "at": 1798502400000
+  },
+  "talking-to-my-daughter-about-the-economy": {
+   "status": "Read",
+   "at": 1798502400000
+  },
+  "the-communist-manifesto": {
+   "status": "Read",
+   "at": 1798502400000
+  },
+  "seeing-like-a-feminist": {
+   "status": "Read",
+   "at": 1798502400000
+  },
+  "less-is-more": {
+   "status": "Read",
+   "at": 1798502400000
+  },
+  "a-fine-balance": {
+   "status": "Read",
+   "at": 1798502400000
+  },
+  "annihilation-of-caste": {
+   "status": "Read",
+   "at": 1798502400000
+  },
+  "the-doctor-and-the-saint": {
+   "status": "Read",
+   "at": 1798502400000
+  },
+  "why-i-am-an-atheist": {
+   "status": "Read",
+   "at": 1798502400000
+  },
+  "train-to-pakistan": {
+   "status": "Read",
+   "at": 1798502400000
+  }
+ }
+}
